@@ -8,7 +8,7 @@ Fuentes del texto:
 - /prueba (citara-web/app/prueba/page.tsx): "Los 7 días empiezan el día que lo conectas." y "Prefiero que me ayuden".
 - Pasos y requisitos: citara/docs/ALTA-DE-CLIENTE.md §1.4 ("Conectar mi WhatsApp", cuenta de Meta, número de la
   app de WhatsApp Business, código QR; app actualizada; apagar bienvenida y ausencia; se cierran WhatsApp Web y
-  los otros dispositivos vinculados).
+  los otros dispositivos vinculados). El cierre de WhatsApp Web no se muestra en público (decisión de Andrés, 3 dic 2026).
 """
 from pathlib import Path
 
@@ -111,14 +111,14 @@ done = "".join(f'<div class="row"{" style=\"border-bottom:1px solid rgba(46,64,8
 page("w3-carrusel", "06", head("Listo") + f"""
 <div class="h1" style="position:absolute;left:90px;right:90px;top:180px;font-size:76px">Tu número sigue <b>en tu app.</b></div>
 <div style="position:absolute;left:90px;right:90px;top:420px">{done}</div>
-<div style="position:absolute;left:90px;right:90px;top:1000px;background:var(--salvia-3);border-left:8px solid var(--naranja);border-radius:0 18px 18px 0;padding:24px 30px;font-size:28px;line-height:1.38">
-  <b style="font-weight:600">Para tener en cuenta:</b> al conectar se cierran WhatsApp Web y los otros dispositivos vinculados.</div>
+<div style="position:absolute;left:90px;right:90px;top:900px;background:var(--salvia-3);border-left:8px solid var(--naranja);border-radius:0 18px 18px 0;padding:24px 30px;font-size:28px;line-height:1.38">
+  <b style="font-weight:600">Y tu prueba arranca:</b> los 7 días gratis empiezan el día que lo conectas.</div>
 <div style="position:absolute;right:90px;bottom:106px">{dots(5)}</div>""")
 
 # ---------- 7. Cierre ----------
 page("w3-carrusel", "07", f"""
 <div style="position:absolute;left:90px;right:90px;top:280px">
-  <div class="eyebrow">Los 7 días empiezan ese día</div>
+  <div class="eyebrow">Pruébalo en tu propio número</div>
   <div class="h1" style="font-size:70px;margin-top:34px">Tu número no cambia.<br>Tu WhatsApp <b>tampoco.</b></div>
   <div class="body" style="margin-top:44px;color:var(--salvia);max-width:860px">Prueba Citara 7 días gratis, sin tarjeta. ¿Prefieres hacerlo con ayuda? Hacemos el alta contigo.</div>
   <div style="margin-top:56px;display:flex;align-items:center;gap:34px">
